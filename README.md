@@ -325,7 +325,6 @@ Scanning is triggered automatically on:
 
 ## Credits
 
-**Project Advisor:** Dr. Danai Chasaki  
-**Course:** Software Security Testing  
+**Project Advisor:** Dr. Danai Chasaki    
 
 Built as a low-fidelity prototype demonstrating IDE-integrated static analysis for security vulnerability detection in C/C++ source code.
