@@ -1,4 +1,4 @@
-# 🛡 SecureScope — C/C++ Security Vulnerability Scanner
+# SecureScope — C/C++ Security Vulnerability Scanner
 
 > A VS Code extension that automatically scans C and C++ source code for common security vulnerabilities in real time — built as part of a Software Security Testing research project.
 
@@ -7,7 +7,7 @@
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [What is SecureScope?](#what-is-securescope)
 - [What Does It Detect?](#what-does-it-detect)
